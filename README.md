@@ -139,7 +139,6 @@ Master of Computer Applications (MCA)
 
 RV College of Engineering, Bengaluru
 
-⸻
 
 📄 License
 
